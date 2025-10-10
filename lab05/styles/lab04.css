@@ -1,0 +1,63 @@
+/*
+
+filename: d
+
+author: d
+
+created: 09/26/2025
+
+last modified: 09/26/2025
+
+description: 
+
+*/
+ * { font-family: calibri, sans-serif; }
+
+body {
+    height: 2000px;
+    margin-left: 200px;
+}
+
+p {margin-left: 10px}
+
+h1 { 
+    color: rgb(128, 0, 119); 
+    font-size: 2em; 
+    font-weight: bold; }
+
+#h2 {color:  rgb(0,128,128); 
+    font-weight: bold; 
+    font-size: 2em;
+}
+#sc {color:  rgb(0,128,128); 
+    font-weight: bold; 
+    font-size: 2em;
+}
+    
+#head {color: red;
+    font-weight: bold;}
+
+#para {color: black;
+    font-weight: bold;}
+
+#s {color: teal;
+    font-weight: bold;}
+
+.special {
+          color: darkorange;
+          font-weight:bold;
+         }
+
+table, th, td { border: 1px solid black; 
+            text-align: center;
+          text-decoration: none;
+         }      
+
+#img {
+    text-align: center;
+    color: teal;
+}
+
+head:hover {
+    background-color: lightblue;
+}
